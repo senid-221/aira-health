@@ -1,5 +1,6 @@
 {
-  "appId": "com.air health.app",
+  "appId": "com.aira.health",
   "appName": "Aira Health",
-  "webDir": "dist"
+  "webDir": "dist",
+  "bundledWebRuntime": false
 }
